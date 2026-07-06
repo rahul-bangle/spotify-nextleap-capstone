@@ -1,0 +1,44 @@
+=============================================================
+NEXTLEAP CAPSTONE: EXECUTION MASTERPLAN (A-GRADE STRATEGY)
+=============================================================
+
+1. ABHI HAMARE PAAS KYA HAI? (Current Inventory)
+-------------------------------------------------
+Source 1: 'updated_spotify_review.csv' (Kaggle/App Store)
+- Total: 60,385 reviews (upto 2022)
+- Pros: Massive scale, real user ratings, predefined sentiment labels.
+- Cons: Lots of noise (complaints about ads, app crashing, free-tier skip limits).
+
+Source 2: 'sportify_reddit_reviews.json' (Reddit)
+- Total: 100 detailed Reddit threads.
+- Pros: High-intent qualitative data. Deep explanations of WHY the algorithm fails.
+
+2. AB MAIN KYA KAR RAHI HOON? (Immediate Next Step)
+-------------------------------------------------
+Action: "Data Refining & Noise Reduction"
+Main ek Python script run kar rahi hoon jo 60,385 raw reviews mein se sirf "Gold" (High-Signal) data extract karega. 
+
+3. KIS HISAAB SE CLEANING HO RAHI HAI? (The Logic)
+-------------------------------------------------
+Filter 1: Length > 15 words (No useless "bad app" comments).
+Filter 2: Rating = 1, 2, or 3 stars (Focus on actual pain points, not praises).
+Filter 3: Keywords Include = "algorithm", "recommend", "discover", "repetitive", "same songs", "radio".
+Filter 4: Keywords Exclude = "ads", "skip limit", "premium", "crash", "podcast" (We don't want business/tech complaints, we only want Product/Discovery complaints).
+
+Target: Extract exactly the Top 1,000 to 1,500 hyper-relevant reviews. 
+Output File: 'Curated_Discovery_Reviews.csv'
+
+4. GOAL KYA HAI AUR KYA ACHIEVE HOGA? (The Outcome)
+-------------------------------------------------
+Goal: Evaluator ko ek working "RAG" (Retrieval-Augmented Generation) app dikhana jo fast aur accurate ho. 
+Achieve kya hoga?
+- Evaluator app mein question puchega: "Why do users hate the Spotify algorithm?"
+- Agar hum 60k raw data daalte, toh AI confuse hoke "Ads and crashes" bol deta (B-Grade mistake).
+- Clean data daalne se AI strictly bolegi: "Users feel stuck in an echo chamber, Daily Mixes repeat the same 20 songs, and Discovery Weekly fails to introduce new genres." (A-Grade PM insight!).
+
+5. EXPECTED NEXT STEPS (After this file is created)
+-------------------------------------------------
+Step 1: Save the Clean Data (Curated_Discovery_Reviews.csv).
+Step 2: Build the Local Embeddings (Sentence Transformers).
+Step 3: Write 'app.py' (Streamlit Interface with 3 Segments & Q&A).
+Step 4: Draft Slides 1, 2, and 3 using this exact data.

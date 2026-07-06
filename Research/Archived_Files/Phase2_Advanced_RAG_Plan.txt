@@ -1,0 +1,60 @@
+====================================================================
+NEXTLEAP CAPSTONE - PHASE 2: ADVANCED RAG & APP ARCHITECTURE
+====================================================================
+
+OVERVIEW:
+This phase transitions us from Data Engineering to Application Development. Based on Kimi's rigorous feedback and the sub-agents' technical research, we are implementing a "Zero-Cost, High-Performance Local RAG" architecture. This guarantees an A-Grade by demonstrating advanced ML concepts while staying completely within Streamlit's free-tier constraints.
+
+--------------------------------------------------------------------
+1. THE 'TOP FELLOW' RAG ARCHITECTURE
+--------------------------------------------------------------------
+We will bypass basic "context stuffing" and implement two cutting-edge techniques locally using FAISS and Sentence-Transformers:
+
+A) Small-to-Big Retrieval (Parent-Child Chunking)
+- The Problem: Embedding whole reviews dilutes the semantic signal.
+- The Solution: We will split the 1,200 curated reviews into smaller sentence chunks ("Children") and embed those. When a query hits a child chunk, the system retrieves the entire original review ("Parent") to provide full context to the evaluator.
+
+B) Offline HyDE (Hypothetical Document Embeddings) / Pre-computation
+- The Problem: Live LLM calls on Streamlit cause rate limits and timeouts.
+- The Solution: We will pre-compute the embeddings and insights locally. We will generate the answers to the "6 Brief Questions" offline. The Streamlit app will load these static artifacts instantly, providing a seamless UX.
+
+--------------------------------------------------------------------
+2. DATA-DERIVED USER SEGMENTS (Completed & Locked)
+--------------------------------------------------------------------
+Instead of making up personas, our clustering algorithm identified 3 actual user segments from the 60k dataset:
+1. "The Broken Radio" (n=1,026): Users frustrated with Artist Radio looping the exact same tracks.
+2. "The Echo Chamber" (n=93): Users complaining that the algorithm traps them in stale, repetitive genre bubbles.
+3. "The Lost Explorer" (n=77): Users actively trying to find new music via Discover Weekly but failing.
+
+*These will directly map to Slide 3 (User Segments) in the final deck.*
+
+--------------------------------------------------------------------
+3. STREAMLIT APP UI / UX PLAN ('app.py')
+-------------------------------------------------
+The dashboard will have 4 clear sections to spoon-feed the evaluator:
+
+TAB 1: "The 6 Brief Questions"
+- Directly answers the NextLeap rubric questions using pre-computed RAG insights.
+- Shows evidence quotes for each answer.
+
+TAB 2: "Data-Derived Personas"
+- Displays the 3 segments (Broken Radio, Echo Chamber, Lost Explorer).
+- Proves that segments are backed by n=1200 quantitative reviews.
+
+TAB 3: "RAG Engine (Live Demo)"
+- A search bar where the evaluator can search the FAISS vector database.
+- Demonstrates Small-to-Big retrieval in real-time using local sentence-transformers.
+
+TAB 4: "Methodology & Transparency"
+- A breakdown of the workflow: Ingest (60k) -> Filter (1.2k) -> Embed -> Retrieve.
+- Explains the limitation (2022 data cross-validated with 2024 Reddit data).
+
+--------------------------------------------------------------------
+4. STEP-BY-STEP EXECUTION ROADMAP
+--------------------------------------------------------------------
+[STEP 1] Environment Setup: Install `faiss-cpu` and `sentence-transformers` locally.
+[STEP 2] Build Index (`build_index.py`): Vectorize the 1,200 reviews and save `faiss_index.bin` and `metadata.pkl`.
+[STEP 3] Build App (`app.py`): Create the Streamlit frontend with the 4 tabs.
+[STEP 4] Test locally -> Push to GitHub -> Deploy to Streamlit Cloud.
+[STEP 5] Deck Creation: Translate these technical feats into PM-speak for the 9-slide deck.
+====================================================================

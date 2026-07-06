@@ -1,0 +1,41 @@
+# Part 1: AI-Powered Review Discovery Engine (A-Grade Execution Plan)
+*Target: Top Fellow Score. No Safe Plays. Pure PM Rigor.*
+
+## 1. The Core Architecture (RAG + Streamlit)
+We are not building a simple chatbot. We are building a "User Research Agentic Workflow" that processes 10,000+ data points to uncover why Spotify users struggle to discover music.
+- **Frontend:** Streamlit Community Cloud (Fast, professional, accessible via a public link).
+- **Backend:** Groq API (Llama-3) for lightning-fast, free inference, or OpenAI API (if you prefer standard GPTs).
+- **Data Engine:** A RAG (Retrieval-Augmented Generation) pipeline using LangChain/LlamaIndex concepts, operating on a static but massive dataset.
+
+## 2. The Data Layer (Solving "At Scale")
+- **Primary Source:** Kaggle Spotify App Reviews dataset (10k+ rows). This proves scale.
+- **Secondary Source:** 100+ manually verified Reddit comments from r/spotify. This proves multi-source analysis (as required by the brief).
+- **How it works:** Both datasets will be cleaned, combined into a single CSV (`validated_reviews.csv`), and bundled into the GitHub repo. Zero risk of live-scraping failures during evaluation.
+
+## 3. The 3-Step Agentic Workflow (What the Evaluator Sees)
+When the evaluator opens the Streamlit app, they won't just see a text box. They will see a visual 3-step pipeline:
+
+### Step 1: The Clustering Engine (Macro View)
+- The app instantly displays a pie chart. The AI has pre-categorized the 10,000 reviews into specific "Discovery Friction" themes (e.g., 40% "Algorithm Echo Chamber", 35% "Poor Genre Exploration UI", 25% "Playlist Fatigue").
+
+### Step 2: User Segmentation (The Bridge to Part 2)
+- The AI defines 3 clear user segments based on the data:
+  1. *The Playlist Prisoner:* Listens to the same 5 playlists, wants to branch out but UI makes it hard.
+  2. *The Genre Explorer:* Tries to find niche music but Spotify's "Daily Mix" keeps pushing mainstream pop.
+  3. *The Vibe Matcher:* Wants music based on current mood, but recommendations are based on past history.
+- **PM Value:** This directly solves the brief's requirement to identify target segments for user interviews (Part 2).
+
+### Step 3: The Interactive "Ask the Data" Agent (The Wow Factor)
+- A chat interface where the evaluator can ask questions against the dataset.
+- *Evaluator types:* "Why do Playlist Prisoners hate Discover Weekly?"
+- *Agent replies:* Synthesizes an answer using RAG, quoting real user reviews from the dataset.
+
+## 4. Addressing Kimi's Risk Factors
+- **API Key Exposure:** We will use `st.secrets` in Streamlit Cloud. The API key will NEVER be pushed to GitHub.
+- **Cold Start:** We will add a "System waking up... fetching 10,000 reviews" loader animation so the evaluator knows the app is working, even if Streamlit is slow to boot.
+- **Transparency:** The app will have a "How it Works" sidebar explicitly showing the prompt chains used, proving PM maturity and understanding of AI workflows.
+
+## 5. Execution Timeline
+- **Today:** Secure Kaggle dataset, clean it, and build the Python Streamlit script (`app.py`).
+- **Tomorrow:** Test the Groq/OpenAI API integration and deploy to Streamlit Cloud.
+- **Day 3-6:** Move entirely to the 10-slide Top Fellow deck, using the outputs from this very app to populate Slides 1, 2, and 3.

@@ -1,0 +1,38 @@
+====================================================================
+NEXTLEAP CAPSTONE - FINAL "UNBEATABLE" PLAN (KIMI REVISED)
+====================================================================
+
+1. THE ARCHITECTURE (STREAMLIT-SAFE)
+--------------------------------------------------------------------
+- Vector Search: Scikit-learn 'NearestNeighbors' (0% crash risk, replaces FAISS)
+- Embedding Model: 'all-MiniLM-L6-v2' (80MB, ultra-fast cold start)
+- Approach: Direct semantic search (Dropped Parent-Child chunking as app reviews are already short, 20-60 words).
+- Terminology: We will label it "Pre-computed RAG Insights" in the UI. No fake "HyDE" buzzwords. Honesty is safer.
+
+2. THE DATASET (MULTI-SOURCE RIGOR)
+--------------------------------------------------------------------
+We are merging two data sources to prove longitudinal patterns:
+- Source 1: App Store CSV (n=1200, Year: 2022)
+- Source 2: Reddit JSON (n=100, Year: 2024)
+* Both will have 'source' and 'year' metadata tags. This kills the "Old Data" risk completely. 
+
+3. TRUE UNSUPERVISED CLUSTERING
+--------------------------------------------------------------------
+- Method: TF-IDF + K-Means (k=4) on the merged dataset.
+- Rule: We do NOT force segment names beforehand. We look at the actual output clusters and name them honestly (e.g., "The Repetition Trap" instead of a forced "Broken Radio" that eats 85% of data).
+
+4. STREAMLIT APP UI (app.py)
+--------------------------------------------------------------------
+TAB 1: The 6 Brief Questions (Pre-computed RAG Insights)
+       - Answers the NextLeap rubric questions directly using the merged data.
+TAB 2: Data-Derived Segments
+       - Shows the mathematically sound clusters with exact sample sizes.
+TAB 3: Live Semantic Search
+       - Evaluator types a query -> Scikit-learn retrieves top 5 similar reviews instantly.
+TAB 4: Methodology & Limitations
+       - Explains the dual-source approach and lightweight local ML stack.
+
+5. NEXT IMMEDIATE ACTION
+--------------------------------------------------------------------
+Run 'data_merger.py' to combine App Store + Reddit and generate the REAL mathematically accurate segments.
+====================================================================

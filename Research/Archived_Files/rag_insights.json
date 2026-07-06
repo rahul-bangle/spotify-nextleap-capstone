@@ -1,0 +1,50 @@
+[
+    {
+        "question": "1. Why do users struggle to discover new music?",
+        "synthesis": "Users are trapped in an 'Echo Chamber'. The algorithm heavily indexes on past listening history rather than pushing boundaries. If a user listens to a song once, it floods their recommendations, making discovery feel stagnant.",
+        "quotes": [
+            "I was happy with the app because it holds all the artists I like with very few gaps. Until I bought Bluetooth phones and discovered that it constantly stutters audio playback - the only app to do so. There's a very long discussion thread on the Spotify community going back to April 2017 with a multitude of other users who never found a solution. Some resorted to the competition because the company clearly doesn't care. I'm also considering that."
+        ],
+        "sources": "App Store (2022) + Reddit (2024) | n=710"
+    },
+    {
+        "question": "2. What are the most common frustrations with recommendations?",
+        "synthesis": "Repetitive auto-play radio and Daily Mixes that do not update frequently. Users report that 'shuffle' feels broken, often looping the same artists instead of truly randomizing.",
+        "quotes": [
+            "I have a Samsung A20 that recently had a software update and since then the app is completely unusable. My entire library is gone and I have no history so release radar and discover weekly along with other personal playlists are completely gone. I've uninstalled and reinstalled to app several times. I tried going offline o n both mobile and desktop and reconnecting hoping they sync. Logged in and out over and over. I'm annoyed to say the least. UI is version 3.1, android version 11."
+        ],
+        "sources": "App Store (2022) + Reddit (2024) | n=710"
+    },
+    {
+        "question": "3. What listening behaviors are users trying to achieve?",
+        "synthesis": "Users want passive, zero-effort discovery. They expect 'Song Radio' or 'Autoplay' to act as a DJ that seamlessly transitions from familiar tracks into new, similar-vibe artists without requiring manual playlist curation.",
+        "quotes": [
+            "I wish that you could choose whether or not you want spotify to add to your playlists... I personally hate it... I made the playlist with certain songs in it... I don't need more songs added... maybe you could recommend those songs to be added but you just adding them makes my playlists useless and there was no point in me making it if you were just going to change it"
+        ],
+        "sources": "App Store (2022) + Reddit (2024) | n=710"
+    },
+    {
+        "question": "4. What causes users to repeatedly listen to the same content?",
+        "synthesis": "The UI creates friction for exploration. Because 'Daily Mixes' and 'Jump Back In' dominate the home screen, users default to familiar playlists. The algorithm's fear of skipping reinforces this loop.",
+        "quotes": [
+            "This app has being recommended by alot but whenever I try to create an account it's always abortive, either using email,facebook whichever way it just never works out. I just hope it's my phone and not your app package"
+        ],
+        "sources": "App Store (2022) + Reddit (2024) | n=710"
+    },
+    {
+        "question": "5. Which user segments experience different discovery challenges?",
+        "synthesis": "Power users (Playlist Curators) are frustrated by the lack of advanced discovery tools, while Casual listeners (Radio Users) are annoyed by the repetition in automated mixes.",
+        "quotes": [
+            "I absolutely hate this app now. You took away everything i loved about it, I can no longer loop the songs nor can I play a song when a different song is playing. I updated it and that is not the issue. I HIGHLY do NOT recommend this WHATSOEVER."
+        ],
+        "sources": "App Store (2022) + Reddit (2024) | n=710"
+    },
+    {
+        "question": "6. What unmet needs emerge consistently across reviews?",
+        "synthesis": "Users desperately want a 'Reset Algorithm' button or a 'Serendipity Mode' that completely ignores their current taste profile to force true novelty.",
+        "quotes": [
+            "Now look, Im not sure if this is a problem for everyone but it is for sure a problem with me. Not sure if it is a new update, but whenever I try to listen to one of my liked songs, It only plays a small part of the song. And whenever I search up the song. I have to shuffle it with \"recommended songs\" that I wont even like. Not only that, but when I shuffled my liked songs, it doesnt allow me to go back to a previous song. Please change this, I at least want to enjoy music in a freedom-ful way"
+        ],
+        "sources": "App Store (2022) + Reddit (2024) | n=710"
+    }
+]

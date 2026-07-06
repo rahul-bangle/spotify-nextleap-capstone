@@ -1,0 +1,43 @@
+## WhatsApp Group Discussion Analysis & Extracted Links (June/July 2026)
+
+### 1. Mentor (Arindham Mukherjee) - Key Instructions & Mentality
+The mentor, Arindham Mukherjee (+91 97427 50831), has dropped several critical guidelines that clarify what evaluators actually want. **This is our scoring blueprint.**
+
+*   **Rule 1: The "Part 4" MVP MUST be a live, deployed production app.**
+    *   *Quote:* "Don't share a loveable link, deploy it to production and share the public URL."
+    *   *Our Action:* We must deploy our Streamlit app to Streamlit Community Cloud or a Vercel/Render equivalent. It cannot be just a local script or a screenshot of a prototype. It needs a public URL.
+
+*   **Rule 2: Do NOT justify "whether" to solve the problem. Go deep into "how" the problem occurs.**
+    *   *Quote:* "You are not trying to make a case for whether to solve this problem :) You need to think about what aspects are users talking about related to this problem. This will allow you to go deeper into the problem in the right directions."
+    *   *Our Action:* Do not waste slide space proving "Music discovery is broken." We must assume it is broken and focus heavily on *why* it is broken (e.g., algorithms optimizing for engagement over novelty). Our App Store/Reddit RAG pipeline will prove the "why."
+
+*   **Rule 3: Secondary Research is just a launchpad.**
+    *   *Quote:* "Secondary research should serve as a starting point..use these themes to go deeper. Discovery phase is a combination of quantitative and qualitative research."
+    *   *Our Action:* Our automated review scraper is the "secondary research." We use it to form the hypothesis, which we then validate.
+
+*   **Rule 4: Do not build a Chatbot. Build a Data Pipeline.**
+    *   *Quote:* "the expectation is not to build a chatbot..the expectation is for you to build a workflow that will scrape reviews to get you insights around the problem statement so that you can dig deeper. Start with PlayStore reviews."
+    *   *Quote:* "ideally the purpose of building a workflow is that it can run on a datasource..you point to the data source and it will run"
+    *   *Our Action:* This perfectly validates our plan. We are NOT building a generic "chat with data" bot. We are building a "Pre-computed RAG Insights" dashboard that ingests a dataset and outputs clustered insights and evidence.
+
+*   **Rule 5: No slides with just external links.**
+    *   *Quote:* "You are allowed to put in links to supporting artefacts (eg. survey links, links to your analysis work, etc) ..but please do not submit a slide which *just* has links to artefacts"
+    *   *Our Action:* Our slides must contain the actual synthesized insights. The link to our Streamlit MVP should be positioned as "Try the live Research Engine here," integrated naturally into the slide.
+
+*   **Rule 6: Target segments matter more than volume.**
+    *   *Quote:* "The idea is *not* to get X number of survey responses but to get *insights* from *your chosen target segment*. Just saying 🫣"
+    *   *Our Action:* We must clearly define our target persona (e.g., "The Stuck-on-Repeat Power User") and tailor our insights specifically to them, rather than claiming we surveyed 1,000 random people.
+
+*   **Rule 7: Web or Mobile MVP is fine.**
+    *   *Quote:* "Ideally, the product should work across platforms... But for the MVP, you can choose to focus on only one platform."
+    *   *Our Action:* Our Streamlit web app MVP is perfectly acceptable.
+
+---
+
+### 2. Peer Sentiments & Competitive Landscape
+*   **Widespread Confusion:** Many peers are confused about Part 1 (Research Engine) vs. Part 4 (Solution MVP). They think they need to build an AI chatbot for the solution.
+*   **Our Advantage:** We have a clear separation. Our script handles the research engine (Part 1), and our Streamlit MVP is the proof of the workflow (and potentially the solution prototype, depending on how we frame the final slide deck).
+*   **Data Scarcity for Gaana:** One peer noted a lack of data for Gaana. This confirms our choice to stick with Spotify (via App Store + Reddit) is much safer.
+*   **Survey Spam:** The chat is flooded with Google Forms. Most students are relying purely on basic surveys. Our automated clustering + LLM synthesis engine will stand out drastically against standard pie-chart survey results.
+
+

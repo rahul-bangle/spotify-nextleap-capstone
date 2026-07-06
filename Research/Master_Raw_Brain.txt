@@ -1,0 +1,11 @@
+====================================================================
+MASTER RAW BRAIN - NEXTLEAP CAPSTONE
+====================================================================
+INSTRUCTIONS FOR RAHUL:
+- Paste any raw text, WhatsApp chats, feedback, mentor comments, or research dumps below.
+- Do not worry about formatting. Just dump it here.
+- Aria will use Python to parse, search, and extract from this file whenever needed, without blowing up the chat context window.
+
+====================================================================
+[RAW DATA STARTS HERE]
+

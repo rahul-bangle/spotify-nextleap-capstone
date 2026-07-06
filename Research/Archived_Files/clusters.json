@@ -1,0 +1,58 @@
+{
+    "The Playlist Prisoner": {
+        "keywords": [
+            "playlist",
+            "shuffle",
+            "loop",
+            "repeat",
+            "add"
+        ],
+        "count": 391,
+        "quotes": [
+            "I can never get it to play my playlist if I try and click on it it will play music close to it and I didn't want that I've been trying so hard on the mobile app and it just sucks please fix it it's super annoying and I am never downloading this app ever again I do not recommend",
+            "It's fun and free, but because of the auto shuffle I can't listen to a single song, even recommended songs I have to wait and listen to 5 other songs just to listen to a song I might not even like."
+        ]
+    },
+    "The Radio Rejector": {
+        "keywords": [
+            "radio",
+            "station",
+            "autoplay",
+            "next",
+            "skip"
+        ],
+        "count": 119,
+        "quotes": [
+            "Usually love Spotify, but recently been having problems with it! After about 15 minutes of playing something it just cuts off, radio silence. When opening app, it takes a long time to respond, doesn't show you what you were listening to so end up having to find episode/song and play from beginning. The other day the whole app just wouldn't open at all?? Something has happened in the recent updates that has made it really buggy and laggy.",
+            "Auto play random songs. It is non sense frustrating. I have set auto play off and it still skip and plays random stuff. Utter garbage. Good quality in song is not answer to the random song recommendation."
+        ]
+    },
+    "The Nostalgia Victim": {
+        "keywords": [
+            "old",
+            "history",
+            "past",
+            "liked",
+            "familiar"
+        ],
+        "count": 19,
+        "quotes": [
+            "I was happy with the app because it holds all the artists I like with very few gaps. Until I bought Bluetooth phones and discovered that it constantly stutters audio playback - the only app to do so. There's a very long discussion thread on the Spotify community going back to April 2017 with a multitude of other users who never found a solution. Some resorted to the competition because the company clearly doesn't care. I'm also considering that.",
+            "The app freezes a lot. Overall since paying for the family plan it feels like and the audio continously cuts out when answering phone calls. Tech support takes forever to answer and gives you simple fixes or work arounds that either don't work or you've already tried even if you told them it doesn't work. I'd gladly pay more to switch to a better music app. The algorithm only plays about50 or so songs even if you have 2k liked songs you'll never hear most of them without specifically searching"
+        ]
+    },
+    "The Echo Chamber": {
+        "keywords": [
+            "algorithm",
+            "recommend",
+            "discover",
+            "mix",
+            "same"
+        ],
+        "count": 181,
+        "quotes": [
+            "Spotify gives you access to a lot of music, but often fails at functionally working. It doesn't have all the albums I want but has an interesting way of recommending new music.",
+            "SECURITY ISSUE. The accounta are not secure, avoid signing in with your email service if you cannot avoid using the app. Have been using it for almost a year to discover this. Your login information is NOT secure. Apart from that.. App is not upto the standard. Bells and whistles but no quality. Low quality customer support for a paid service. The audio is very low quality, also the support executives have zero clue about their own product."
+        ]
+    }
+}
