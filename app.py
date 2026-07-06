@@ -110,7 +110,18 @@ with tab3:
         if query:
             if models_loaded:
                 with st.spinner("Embedding query and finding nearest neighbors..."):
+                    # Encode the query
                     query_emb = embedder.encode([query])
+                    
+                    # Convert to numpy array and ensure 2D shape (1, n_features)
+                    if isinstance(query_emb, list):
+                        query_emb = np.array(query_emb)
+                    
+                    # SentenceTransformer sometimes returns 1D array for single string, 
+                    # scikit-learn nearest neighbors requires 2D
+                    if len(query_emb.shape) == 1:
+                        query_emb = query_emb.reshape(1, -1)
+                        
                     distances, indices = nn.kneighbors(query_emb)
                     
                     st.success(f"Found {len(indices[0])} similar reviews!")
